@@ -9,6 +9,7 @@ PROYECTOS.forEach(p => {
     ficha.innerHTML = `
       <form method="dialog"><button>Cerrar</button></form>
       <h2>${p.nombre}</h2>
+            ${p.propaganda ? `<video class="propaganda" src="${p.propaganda}" controls preload="metadata"></video>` : ''}
       <h3>Problema</h3><p>${p.problema}</p>
       <h3>Arquitectura</h3><p>${p.arquitectura}</p>
       <h3>Tecnologías</h3><p>${p.tecnologias}</p>
