@@ -11,6 +11,7 @@ const PROYECTOS = [
       'Exportas el informe o lo compartes con un link público'
     ],
     arquitectura: 'Monolito en Flask organizado por módulos (Blueprints). Pandas procesa los datos, PostgreSQL guarda la información, Cloudinary almacena los archivos, Brevo envía los correos y Render publica la aplicación.',
+    tecnologias: 'Python, Flask, pandas, PostgreSQL y Bootstrap.',
     logos: ['python', 'flask', 'pandas', 'postgresql', 'bootstrap'],
     beneficios: [
       'Automatización de informes',
@@ -25,29 +26,60 @@ const PROYECTOS = [
     repo: 'https://github.com/diegocriado31/informeYA'
   },
 
-
-  {
-    nombre: 'Gestión de técnicos',
-    resumen: 'App Android para solicitudes y asignación de técnicos.',
-    problema: 'Completar',
-    arquitectura: 'Completar',
-    tecnologias: 'Completar',
-    videos: [],
-    capturas: [],
-    repo: ''
-  },
-  {
-    nombre: 'Plataforma web',
-    resumen: 'Proyecto académico en equipo.',
-    problema: 'Completar',
-    arquitectura: 'Completar',
-    tecnologias: 'React, JavaScript, Java y MongoDB.',
-    videos: [],
-    capturas: [],
-    repo: ''
-  },
-
     {
+    nombre: 'UrbanStyle',
+    imagen: 'img/urbanstyle.png',
+    resumen: 'Tienda online de ropa urbana y zapatillas. Proyecto en equipo.',
+    problema: 'Una boutique de moda urbana necesita vender en línea y administrar su catálogo y usuarios.',
+    solucion: [
+      'Catálogo por categoría, detalle de producto y carrito',
+      'Registro e inicio de sesión',
+      'Panel de administración según el rol',
+      'Blogs y contacto'
+    ],
+    arquitectura: 'Front en React que consume una API REST en Spring Boot, organizada en controladores, servicios y repositorios, con datos en MongoDB Atlas.',
+    beneficios: [
+      'Autenticación con JWT',
+      'Roles de supervisor, comercial y cliente',
+      'API documentada con Swagger'
+    ],
+    tecnologias: 'React, Vite, Bootstrap, Java, Spring Boot y MongoDB. Proyecto de Desarrollo Fullstack II, Duoc UC.',
+    logos: ['react', 'java', 'spring', 'mongodb', 'bootstrap'],
+    propaganda: 'video/GrabacionUrban.mp4',
+    videos: [],
+    capturas: [],
+    url: 'https://urbanfront.onrender.com',
+     nota: '⏳ La primera carga puede tardar un minuto, porque el servidor gratuito se duerme cuando no hay visitas.',
+    repo: 'https://github.com/DiegoCriado31/urbanBack',
+    repoFront:'https://github.com/DiegoCriado31/urbanFront'
+  },
+
+  {
+    nombre: 'TicketTI',
+    imagen: 'img/logoti.png',
+    resumen: 'App Android para registrar y seguir solicitudes de servicios informáticos.',
+    problema: 'Las solicitudes llegan por WhatsApp y se pierde la trazabilidad: no tienen código, estado, prioridad ni responsable.',
+    solucion: [
+      'El cliente crea una solicitud y recibe un código automático',
+      'El administrador asigna técnico y prioridad',
+      'El técnico cambia el estado y agrega comentarios con foto',
+      'El cliente confirma la solución o pide reapertura'
+    ],
+    arquitectura: 'MVVM: pantallas en Compose, lógica en ViewModels y datos mediante repositorios, con Room para guardar en el teléfono y Retrofit para consultar una API de solo lectura.',
+    beneficios: [
+      'Trazabilidad con historial de cambios',
+      'Vistas según el rol: administrador, técnico y cliente',
+      'Evidencia con cámara o galería',
+      'Resumen para compartir por WhatsApp'
+    ],
+    tecnologias: 'Kotlin, Jetpack Compose, Room, Retrofit y pruebas automatizadas.',
+    logos: ['kotlin', 'android', 'jetpackcompose'],
+    videos: [],
+    capturas: ['img/ticketti-1.png', 'img/ticketti-2.png', 'img/ticketti-3.png', 'img/ticketti-4.png', 'img/ticketti-5.png'],
+    repo: 'https://github.com/DiegoCriado31/TicketTI-Grupo10-DSY1105'
+  },
+
+  {
     estado: 'en-desarrollo',
     nombre: 'Contaling',
     resumen: 'ERP conectado al SII.',
