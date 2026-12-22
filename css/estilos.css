@@ -43,7 +43,7 @@ main { text-align: center; }
 
 .propaganda { display: block; width: 100%; max-width: 480px; max-height: 45vh; margin: 1rem auto; border-radius: 16px; }
 
-.tarjeta img { width: 100%; height: 160px; object-fit: cover; border-radius: 10px; }
+.tarjeta img { width: 100%; height: 220px; object-fit: contain; background: #041a52; border-radius: 10px; }
 
 #ficha { border: 2px solid transparent;
   background: linear-gradient(#0a1232, #0a1232) padding-box,
@@ -91,3 +91,8 @@ footer { max-width: none; margin-top: 4rem; text-align: center; color: #b0c4de;
   border-top: 1px solid rgba(100,150,255,.3); background: rgba(5,11,31,.85); }
 footer a { display: inline-block; margin: 0 .7rem; color: #33d6f5; text-decoration: none; }
 footer a:hover { color: #fff; }
+
+#ficha .capturas { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 12px; }
+#ficha .capturas a { flex: 0 0 auto; }
+#ficha .capturas img { display: block; width: auto; height: 340px; border-radius: 12px;
+  border: 1px solid #33467a; }

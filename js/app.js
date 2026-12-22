@@ -25,9 +25,12 @@ PROYECTOS.forEach(p => {
       <h3>Tecnologías</h3><p>${p.tecnologias}</p>
       <div class="logos">${logos}</div>
       ${(p.videos || []).map(v => `<iframe src="${v}" title="Video" allowfullscreen></iframe>`).join('')}
-      ${(p.capturas || []).map(c => `<img src="${c}" alt="Captura">`).join('')}
+            ${(p.capturas || []).length ? `<h4>Capturas</h4><div class="capturas">${p.capturas.map(c =>
+        `<a href="${c}" target="_blank"><img src="${c}" alt="Captura de ${p.nombre}"></a>`).join('')}</div>` : ''}
       ${p.url ? `<p><a class="probar" href="${p.url}" target="_blank" rel="noopener">Probar la app</a></p>` : ''}
-      ${p.repo ? `<p><a href="${p.repo}" target="_blank" rel="noopener">Ver código</a></p>` : ''}`;
+      ${p.nota ? `<small class="nota">${p.nota}</small>` : ''}
+      ${p.repoFront ? `<p><a href="${p.repoFront}" target="_blank" rel="noopener">Ver código front</a></p>` : ''}
+      ${p.repo ? `<p><a href="${p.repo}" target="_blank" rel="noopener">${p.repoFront ? 'Ver código back' : 'Ver código'}</a></p>` : ''}`;
     ficha.showModal();
   };
     if (p.estado === 'proximas') boton.onclick = null;
