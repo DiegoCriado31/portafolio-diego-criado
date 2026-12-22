@@ -49,7 +49,7 @@ const PROYECTOS = [
     videos: [],
     capturas: [],
     url: 'https://urbanfront.onrender.com',
-     nota: '⏳ La primera carga puede tardar un minuto, porque el servidor gratuito se duerme cuando no hay visitas.',
+    nota:  '⏳ El catálogo puede tardar unos minutos la primera vez, mientras despierta el servidor (plan gratuito).',
     repo: 'https://github.com/DiegoCriado31/urbanBack',
     repoFront:'https://github.com/DiegoCriado31/urbanFront'
   },
