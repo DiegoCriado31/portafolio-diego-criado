@@ -40,3 +40,5 @@ main { text-align: center; }
 .linkedin { background: #0a66c2; }
 .correo { background: #c5221f; }
 .whatsapp { background: #0f7a6d; }
+
+.propaganda { display: block; width: 100%; max-width: 480px; max-height: 45vh; margin: 1rem auto; border-radius: 16px; }
