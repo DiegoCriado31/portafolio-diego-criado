@@ -81,14 +81,24 @@ const PROYECTOS = [
 
   {
     estado: 'en-desarrollo',
-    nombre: 'Contaling',
-    resumen: 'ERP conectado al SII.',
-    problema: 'Centralizar la gestión de un negocio y su relación con el SII.',
-    solucion: ['ERP en construcción'],
-    arquitectura: 'En definición.',
-    beneficios: ['Gestión en un solo lugar'],
-    tecnologias: 'En definición.',
-    videos: [], capturas: []
+    nombre: 'ContaLink',
+    imagen: 'img/contalink.png',
+    resumen: 'Contabilidad y facturación electrónica para pymes chilenas. En desarrollo.',
+    problema: 'Las pymes y contadores necesitan llevar libros, documentos tributarios y remuneraciones de forma simple y en un solo lugar.',
+    solucion: [
+      'Ya en código: registro, inicio de sesión y verificación por código',
+      'Diseñado en mockups: panel, emisión de documentos y alertas',
+      'Planificado: integración con el SII y libros contables'
+    ],
+    arquitectura: 'Front y back separados: aplicación en Angular y API REST en FastAPI, con base de datos PostgreSQL.',
+    beneficios: [
+      'Autenticación con JWT y códigos OTP',
+      'Control de dispositivos y licencias',
+      'Registro de auditoría y límite de solicitudes'
+    ],
+    tecnologias: 'Angular, TypeScript, Python, FastAPI, SQLAlchemy y PostgreSQL.',
+    logos: ['angular', 'typescript', 'python', 'fastapi', 'postgresql'],
+    capturas: ['img/contalink-1.png', 'img/contalink-2.png']
   },
 
   {
